@@ -1,6 +1,6 @@
 # Donkey Kong Land 2: Diddy's Nightmare
 
-**Version 1.0**  
+**Version 1.1**  
 By Zoteca Dragonforge (@bfgdragonzoteca) 🐉
 
 ---
@@ -57,6 +57,7 @@ Both patches are safe to apply in either order.
 - This is a **text-only hack**. No gameplay, graphics, or music changes were made.
 - The goal was to give DKL2 its own identity and atmosphere while keeping the original gameplay intact.
 - Perfect for spooky season or anyone who wants a fresh take on a classic.
+- Prefer the original v1.0 level names? The earlier patch remains available in the v1.0 release.
 
 ---
 
@@ -71,6 +72,9 @@ Special thanks to the RomHacking.net community for keeping the spirit of these o
 ---
 
 ## VERSION HISTORY
+
+**v1.1** — December 27, 2026  
+- Strengthened some level names for a stronger nightmare/fever-dream atmosphere.
 
 **v1.0** — April 30, 2026  
 - Initial release
